@@ -1,0 +1,26 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helveitca neue';
+}
+html,body{
+  height: 100%;
+  width: 100;
+
+}
+.card{
+  background-color: pink;
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+  margin: 20px;
+  padding: 10px;
+}
+.nav{
+  background-color: rgb(32, 117, 191);
+  padding: 10px;
+  margin: 5px;
+}

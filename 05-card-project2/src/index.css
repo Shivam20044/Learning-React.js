@@ -1,0 +1,129 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helveitca neue';
+}
+html,body{
+  height: 100%;
+  width: 100;
+
+}
+.parent{
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(204, 210, 213);
+  padding: 30px;
+}
+.card{
+  height: 400px;
+  width: 300px;
+  background-color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 25px;
+  -webkit-border-radius: 25px;
+  -moz-border-radius: 25px;
+  -ms-border-radius: 25px;
+  -o-border-radius: 25px;
+}
+.card .top{
+  display: flex;
+  justify-content: space-between;
+}
+.card .top .available{
+  /* border: 1px solid black; */
+  background-color: rgb(60, 236, 60);
+  color: white;
+  font-size: 12px;
+  padding: 5px;
+  font-weight: 400;
+  border-radius: 999px;
+  -webkit-border-radius: 999px;
+  -moz-border-radius: 999px;
+  -ms-border-radius: 999px;
+  -o-border-radius: 999px;
+}
+
+.centre{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.centre .profile{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.centre .profile img{
+  height: 110px;
+  width: 110px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  object-fit: cover;
+}
+.profile .name{
+  margin-top: 13px;
+  font-size: 22px;
+  font-weight: 500;
+}
+.over{
+  font-size: 10px;
+  color: #8d8d8d;
+  font-weight: 400;
+  margin-top: 5px;
+}
+.ident{
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  color: skyblue;
+  padding: 3px 6px;
+  font-size: 12px;
+  gap: 3px;
+}
+.skill{
+  display: flex;
+  justify-content: space-evenly;
+  margin: 5px;
+}
+.skill h4{
+  font-size: 12px;
+  border: 1px solid #8d8d8d;
+  margin-left: 20px;
+  padding: 3px 5px 3px;
+  font-weight: 100;
+  border-radius: 999px;
+  -webkit-border-radius: 999px;
+  -moz-border-radius: 999px;
+  -ms-border-radius: 999px;
+  -o-border-radius: 999px;
+}
+.skill .heh{
+  background-color: rgb(60, 188, 239);
+  color: white;
+}
+.intro{
+  width: 220px;
+  margin-left: 20px;
+  font-size: 13px;
+  color: #8d8d8d;
+  margin-top: 10px;
+}
+.bottom{
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid #8d8d8d;
+}
+.bottom h3{
+  /* border-top: 1px solid #8d8d8d; */
+  font-size: 14px;
+  font-weight: 300;
+  margin-top: 10px;
+}

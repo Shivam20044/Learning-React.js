@@ -1,0 +1,24 @@
+.main{
+    height: 50vh;
+    width: 100%;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px;
+}
+.count{
+    height: 40px;
+    width: 40px;
+    background-color: rgb(107, 180, 244);
+    border-radius: 30%;
+    -webkit-border-radius: 30%;
+    -moz-border-radius: 30%;
+    -ms-border-radius: 30%;
+    -o-border-radius: 30%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
