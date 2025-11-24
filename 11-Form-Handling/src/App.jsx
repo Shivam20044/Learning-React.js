@@ -1,8 +1,14 @@
 import React from 'react'
+import FormHandling from './component/FormHandling'
+import InputHandling from './component/InputHandling'
 
 const App = () => {
   return (
-    <div> </div>
+    <div>
+      <FormHandling/>
+      <InputHandling/>
+
+    </div>
   )
 }
 
