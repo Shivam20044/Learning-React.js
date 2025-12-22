@@ -58,7 +58,7 @@ const App = () => {
         
       </form>
       
-      <div className=' lg:w-1/2 lg:border-l-1 p-10'> 
+      <div className=' lg:w-1/2 lg:border-l p-10'> 
         <h1 className='text-4xl font-bold'>Recent Notes</h1>
         <div className='flex gap-5 flex-wrap mt-5 items-start justify-start h-[90%] overflow-auto' >
           {task.map(function(elem,idx){
